@@ -27,7 +27,7 @@ addition | ``` A = B + C; ```
 subtraction | ``` B = A - D; ```
 multiplication | ``` C = A * B; ```
 division | ``` D = A / B; ```
-unary negation | ``` E = -D; ```
+unary minus | ``` E = -D; ```
 ## vector to digit operators
 type | usage
 ---|---
