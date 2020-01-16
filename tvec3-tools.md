@@ -43,7 +43,10 @@ not equals | ``` A!=E ```
 ## utility functions
 type | usage
 ---|---
+return the squared magnitude | ``` A.length2() ```
+return the magnitude | ``` A.length() ```
 return normalized vector | ``` B = A.normalized() ```
 normalize vector data | ``` A.normalize(); ```
 cross product of 2 vectors | ``` C = A.cross(B); ```
 dot product of 2 vectors | ``` A.dot(B); ```
+linear interpolation of 2 vectors | ``` A.lerp(B,.333) ```
