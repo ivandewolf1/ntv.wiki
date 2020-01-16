@@ -15,9 +15,13 @@ float IdotN = I.dot(N);
 let's see now.... hmm.
 um,
 tvec3 has 2 normalization functions. One leaves the vector unaffected, but returns a normalized vector:
+
 ``` A = B.normalized() ```
+
 this would leave B unaffected
+
 ``` B.normalize() ```
-will normalize the vector B. 
+
+will normalize the vector B in place.  
 
  
