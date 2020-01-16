@@ -1,73 +1,49 @@
 # templated vectors of 3 dimensions
 
 ## constructors:
-simple
-``` tvec3<float> A; ```
-initialized with X, Y, Z values
-``` tvec3<float> B(.1,.2,.3); ```
-initialized with a single value for X, Y, and Z
-``` tvec3<float> C(.4); ```
-  tvec3<float> D(B);
-  cout <<A<<", "<<B<<", "<<C<<", "<<D<<endl;
- //-------------------------------------
-   cout<<"\nAssignment operators:"<<endl;
-  A = 1.2345;
-  B = C;
-  cout <<A<<", "<<B<<", "<<C<<endl;
-  A = 1;
-  B= .1;
-  A += B;
-  cout <<A<<", "<<B<<endl;
-  A -= B;
-  cout <<A<<", "<<B<<endl;
-  A *= 2;
-  B /= 2;
-  C = 3;
-  C[1] = .3;
-  D.set(10,9,8);
-  cout <<A<<", "<<B<<", "<<C<<", "<<D<<endl;
- //-------------------------------------
-   cout<<"\nvector to vector operators:"<<endl;
-  A = B = C = D = .25;
-  A = B + C;
-  B = A - D;
-  C = A * B;
-  D = A / B;
-  tvec3<float> E;
-  E = -D;
-  cout <<A<<", "<<B<<", "<<C<<", "<<D<<", "<<E<<endl;
- //-------------------------------------
-   cout<<"\nvector to digit operators:"<<endl;
-  A = B = C = D = E =1.5;
-  A = C + .1;
-  B = .1 + C;
-  C = A - -1;
-  D = .1 - A;
-  cout <<A<<", "<<B<<", "<<C<<", "<<D<<endl;
-  A = B = C = D = E =1.5;
-  A = C * 2;
-  B = 2 * C;
-  C = E / 2;
-  D = 2 / E;
-  cout <<A<<", "<<B<<", "<<C<<", "<<D<<endl;
-  //-------------------------------------
-  cout<<"\nequality:"<<endl;
-  A = B = C = 1;
-  D = E = 2;
-  if(A==B)cout<<"a == b"<<endl;
-  if(A==E)cout<<"SHOULD NOT PRINT"<<endl;
-  if(A!=E)cout<<"a != e"<<endl;
-  if(A!=B)cout<<"SHOULD NOT PRINT"<<endl;
-  //-------------------------------------
-  cout<<"\nutility functions:"<<endl;
-  A = 1;
-  B = A.normalized() * 2;
-  cout<<A<<" "<< B.length2()<<" and "<<B.length()<<endl;
-  A.normalize();
-  cout<<A<<endl;
-  A = 1;
-  B = 1;
-  B[1] = .5;
-  C = A.cross(B);
-  // dot should be 2.5, cross should be (.5,0,-.5)
-  cout <<"dot: "<<A.dot(B)<<" cross:"<<C<<endl;
+type| usage
+---|---
+simple | ``` tvec3<float> A; ```
+initialized with X Y Z values | ``` tvec3<float> B(.1,.2,.3); ```
+initialized with a single value for X Y and Z | ``` tvec3<float> C(.4); ```
+initialized with an existing tvec | ``` tvec3<float> D(B); ```
+
+## Assignment operators:
+type | usage
+---|---
+assign a single value to X Y and Z | ``` A = 1.2345; ```
+assign the values to equal an existing vector | ``` B = C; ```
+assign the sum of 2 vectors | ``` A += B; ```
+assign the difference of 2 vectors | A -= B;
+assign the multiple of 2 vectors | A *= 2;
+assign 2 vectors divided | B /= 2;
+assign X Y and Z to a single value | C = 3;
+assign a single value to X, Y, or Z | C[1] = .3;
+assign a vlue to X, Y, and Z | D.set(10,9,8);
+## vector to vector operators
+type | usage
+---|---
+addition | A = B + C;
+subtraction | B = A - D;
+multiplication | C = A * B;
+division | D = A / B;
+unary negation | E = -D;
+## vector to digit operators
+type | usage
+---|---
+addition | A = C + .1;
+subtraction | C = A - 3;
+multiplication | A = C * 2;
+division | C = E / 2;
+## equality
+type | usage
+---|---
+equals | A==B
+not equals | A!=E
+## utility functions
+type | usage
+---|---
+return normalized vector | B = A.normalized()
+normalize vector data | A.normalize();
+cross product of 2 vectors | C = A.cross(B);
+dot product of 2 vectors | A.dot(B);
