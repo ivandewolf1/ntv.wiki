@@ -14,36 +14,36 @@ type | usage
 assign a single value to X Y and Z | ``` A = 1.2345; ```
 assign the values to equal an existing vector | ``` B = C; ```
 assign the sum of 2 vectors | ``` A += B; ```
-assign the difference of 2 vectors | A -= B;
-assign the multiple of 2 vectors | A *= 2;
-assign 2 vectors divided | B /= 2;
-assign X Y and Z to a single value | C = 3;
-assign a single value to X, Y, or Z | C[1] = .3;
-assign a vlue to X, Y, and Z | D.set(10,9,8);
+assign the difference of 2 vectors | ``` A -= B; ```
+assign the multiple of 2 vectors | ``` A *= 2; ```
+assign 2 vectors divided | ``` B /= 2; ```
+assign X Y and Z to a single value | ``` C = 3; ```
+assign a single value to X, Y, or Z | ```C[1] = .3; ```
+assign a vlue to X, Y, and Z | ``` D.set(10,9,8); ```
 ## vector to vector operators
 type | usage
 ---|---
-addition | A = B + C;
-subtraction | B = A - D;
-multiplication | C = A * B;
-division | D = A / B;
-unary negation | E = -D;
+addition | ``` A = B + C; ```
+subtraction | ``` B = A - D; ```
+multiplication | ``` C = A * B; ```
+division | ``` D = A / B; ```
+unary negation | ``` E = -D; ```
 ## vector to digit operators
 type | usage
 ---|---
-addition | A = C + .1;
-subtraction | C = A - 3;
-multiplication | A = C * 2;
-division | C = E / 2;
+addition | ``` A = C + .1; ```
+subtraction | ``` C = A - 3; ```
+multiplication | ``` A = C * 2; ```
+division | ``` C = E / 2; ```
 ## equality
 type | usage
 ---|---
-equals | A==B
-not equals | A!=E
+equals | ``` A==B ```
+not equals | ``` A!=E ```
 ## utility functions
 type | usage
 ---|---
-return normalized vector | B = A.normalized()
-normalize vector data | A.normalize();
-cross product of 2 vectors | C = A.cross(B);
-dot product of 2 vectors | A.dot(B);
+return normalized vector | ``` B = A.normalized() ```
+normalize vector data | ``` A.normalize(); ```
+cross product of 2 vectors | ``` C = A.cross(B); ```
+dot product of 2 vectors | ``` A.dot(B); ```
