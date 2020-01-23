@@ -15,8 +15,10 @@ assign a single value to X Y and Z | ``` A = 1.2345; ```
 assign the values to equal an existing vector | ``` B = C; ```
 assign the sum of 2 vectors | ``` A += B; ```
 assign the difference of 2 vectors | ``` A -= B; ```
-assign the multiple of 2 vectors | ``` A *= 2; ```
-assign 2 vectors divided | ``` B /= 2; ```
+assign the multiple of a vector and scalar | ``` A *= 2; ```
+assign a vectors and scalar divided | ``` B /= 2; ```
+assign the multiple of 2 vectors | ``` A *= B; ```
+assign 2 vectors divided | ``` B /= A; ```
 assign X Y and Z to a single value | ``` C = 3; ```
 assign a single value to X, Y, or Z | ```C[1] = .3; ```
 assign a vlue to X, Y, and Z | ``` D.set(10,9,8); ```
