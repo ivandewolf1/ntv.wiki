@@ -24,4 +24,11 @@ this would leave B unaffected
 
 will normalize the vector B in place.  
 
+astyle might make the code slightly more legible
+```
+mkdir legible
+cp src/*.h legible/
+astyle -n -F -p -xg -k3 -xB -xD -r "./legible/*.h" 
+```
+but the dense, terse style will remain in this repo.
  
